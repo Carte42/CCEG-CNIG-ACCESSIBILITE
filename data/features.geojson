@@ -1,0 +1,71 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [4.4720, 43.8220], [4.4730, 43.8220], [4.4730, 43.8215], [4.4720, 43.8215], [4.4720, 43.8220]
+        ]]
+      },
+      "properties": {
+        "id": "PKC_001",
+        "nom": "Parking exemple A",
+        "commune": "Commune A",
+        "classe_finale": "refuge_territorial",
+        "classe_label": "Refuge territorial",
+        "categorie_cctp": "public",
+        "inondable_t20": false,
+        "inondable_t100": false,
+        "inondable_t1000": false,
+        "capacite_places": 200,
+        "justif_finale": "Grande capacité, hors zone PPRI, accès direct voie principale."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [4.4780, 43.8180], [4.4790, 43.8180], [4.4790, 43.8175], [4.4780, 43.8175], [4.4780, 43.8180]
+        ]]
+      },
+      "properties": {
+        "id": "PKC_002",
+        "nom": "Parking exemple B",
+        "commune": "Commune A",
+        "classe_finale": "refuge_communal",
+        "classe_label": "Refuge communal",
+        "categorie_cctp": "public",
+        "inondable_t20": false,
+        "inondable_t100": true,
+        "inondable_t1000": true,
+        "capacite_places": 80,
+        "justif_finale": "Capacité moyenne, inondable en T100."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [4.4850, 43.8250], [4.4860, 43.8250], [4.4860, 43.8245], [4.4850, 43.8245], [4.4850, 43.8250]
+        ]]
+      },
+      "properties": {
+        "id": "PKC_003",
+        "nom": "Parking exemple C (privé)",
+        "commune": "Commune B",
+        "classe_finale": "mobilisable_sous_conditions",
+        "classe_label": "Mobilisable sous conditions",
+        "categorie_cctp": "mobilisable_prix2",
+        "inondable_t20": false,
+        "inondable_t100": false,
+        "inondable_t1000": false,
+        "capacite_places": 120,
+        "justif_finale": "Foncier privé, convention à établir avec le gestionnaire."
+      }
+    }
+  ]
+}
